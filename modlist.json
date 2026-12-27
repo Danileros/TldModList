@@ -2,13 +2,34 @@
 	"version": "2",
 	"author": "Danileros",
 	"authorURL": "https://github.com/Danileros",
+	"supportURL": "",
 	"mods": [
 		{
+			"type": "mod",
+			"version": "1.2.1",
 			"name": "Long Largo",
-			"version": "1.2.0",
-			"updated": "2026-11-15",
+			"displayName": "",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-07-25",
+			"updated": "2026-12-27",
+			"downloadURL": "https://github.com/Danileros/LongLargo/releases/download/v1.2.1/LongLargo1.2.1.zip",
 			"modURL": "https://github.com/Danileros/LongLargo",
-			"downloadURL": "https://github.com/Danileros/LongLargo/releases/download/v1.2.0/LongLargo1.2.0.zip",
+			"description": "<p>Long Largo is a mod with a single goal: to enhance your gaming experience by improving the music.</p><p>Long Largo restores music from the story campaign and integrates it into your playthrough.</p><p>...And you can even disable wolf stalking sound!</p>",
+			"tags": "audio, music, soundtrack, stalking",
+			"categories": [
+				"Audio"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://raw.githubusercontent.com/Danileros/TldModList/main/logo_LongLargo.jpg"
+			],
+			"dependencies": [
+				"ModSettings",
+				"AudioCore"
+			],
 			"status": {
 				"working": true,
 				"beta": false,
@@ -17,24 +38,9 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.60",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
-
-			"type": "mod",
-			"displayName": "",
-			"author": "",
-			"previousAuthors": "",
-			"released": "2026-07-25",
-			"description": "<p>Long Largo is a mod with a single goal: to enhance your gaming experience by improving the music.</p><p>Long Largo restores music from the story campaign and integrates it into your playthrough.</p><p>...And you can even disable wolf stalking sound!</p>",
-			"tags": "audio, music, soundtrack, stalking",
-			"categories": [ "Audio" ],
-			"gameversion": [ "vanilla" ],
-			"images": [ "https://raw.githubusercontent.com/Danileros/TldModList/main/logo_LongLargo.jpg" ],
-			"dependencies": [
-				"ModSettings",
-				"AudioCore"
-			],
 			"updater": {
 				"enable": true,
 				"downloads": []
@@ -43,47 +49,28 @@
 			"replaces": []
 		},
 		{
-			"name": "Debug Output",
-			"version": "1.0.0",
-			"updated": "2026-08-17",
-			"modURL": "https://github.com/Danileros/DebugOutput",
-			"downloadURL": "https://github.com/Danileros/DebugOutput/releases/download/v1.0.0/DebugOutput.dll",
-			"status": {
-				"working": true,
-				"beta": false,
-				"patchnotes": "",
-				"notes": "",
-				"issues": ""
-			},
-			"testedon": {
-				"tldversion": "2.60",
-				"mlversion": "0.7.2"
-			},
-
 			"type": "mod",
+			"version": "1.0.0",
+			"name": "Debug Output",
 			"displayName": "",
 			"author": "",
 			"previousAuthors": "",
 			"released": "2026-08-17",
+			"updated": "2026-08-17",
+			"downloadURL": "https://github.com/Danileros/DebugOutput/releases/download/v1.0.0/DebugOutput.dll",
+			"modURL": "https://github.com/Danileros/DebugOutput",
 			"description": "<p>Debug Output is a mod created specifically for mod developers.</p><p>It assists in mod debugging by enabling a special debug mode that displays important mod parameters in real time as text or a table.</p><p>See <a href=\"https://github.com/Danileros/DebugOutput/blob/main/README.MD\">readme for more info</a>.</p>",
 			"tags": "debug",
-			"categories": [ "Utility Mod" ],
-			"gameversion": [ "vanilla" ],
-			"images": [ "https://raw.githubusercontent.com/Danileros/TldModList/main/logo_DebugOutput.jpg" ],
-			"dependencies": [ ],
-			"updater": {
-				"enable": true,
-				"downloads": []
-			},
-			"aliases": [],
-			"replaces": []
-		},
-		{
-			"name": "QoL Firestart",
-			"version": "1.1.2",
-			"updated": "2026-09-12",
-			"modURL": "https://github.com/Danileros/QoLFirestart",
-			"downloadURL": "https://github.com/Danileros/QoLFirestart/releases/download/v1.1.2/QoLFireStart1.1.2.zip",
+			"categories": [
+				"Utility Mod"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://raw.githubusercontent.com/Danileros/TldModList/main/logo_DebugOutput.jpg"
+			],
+			"dependencies": [],
 			"status": {
 				"working": true,
 				"beta": false,
@@ -95,18 +82,6 @@
 				"tldversion": "2.60",
 				"mlversion": "0.7.2"
 			},
-
-			"type": "mod",
-			"displayName": "",
-			"author": "",
-			"previousAuthors": "",
-			"released": "2026-07-27",
-			"description": "<p>QoL FireStart is a mod that makes fire starting process a little simpler by choosing optimal gear.</p><p>This includes choosing a torch if lit, or a magnifying lens if weather permits, as well as protecting the birchbark and choosing a book or stick as fuel.</p>",
-			"tags": "fire, firestart, fuel",
-			"categories": [ "Quality of Life" ],
-			"gameversion": [ "vanilla" ],
-			"images": [ "https://raw.githubusercontent.com/Danileros/TldModList/main/logo_QoLFirestart.png" ],
-			"dependencies": [ ],
 			"updater": {
 				"enable": true,
 				"downloads": []
@@ -115,11 +90,69 @@
 			"replaces": []
 		},
 		{
-			"name": "QoL StaminaStays",
+			"type": "mod",
+			"version": "1.1.2",
+			"name": "QoL Firestart",
+			"displayName": "",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-07-27",
+			"updated": "2026-09-12",
+			"downloadURL": "https://github.com/Danileros/QoLFirestart/releases/download/v1.1.2/QoLFireStart1.1.2.zip",
+			"modURL": "https://github.com/Danileros/QoLFirestart",
+			"description": "<p>QoL FireStart is a mod that makes fire starting process a little simpler by choosing optimal gear.</p><p>This includes choosing a torch if lit, or a magnifying lens if weather permits, as well as protecting the birchbark and choosing a book or stick as fuel.</p>",
+			"tags": "fire, firestart, fuel",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://raw.githubusercontent.com/Danileros/TldModList/main/logo_QoLFirestart.png"
+			],
+			"dependencies": [],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "",
+				"notes": "",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.60",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
+		},
+		{
+			"type": "mod",
 			"version": "1.1.0",
+			"name": "QoL StaminaStays",
+			"displayName": "",
+			"author": "",
+			"previousAuthors": "",
+			"released": "2026-08-04",
 			"updated": "2026-08-20",
-			"modURL": "https://github.com/Danileros/QoLStaminaStays",
 			"downloadURL": "https://github.com/Danileros/QoLStaminaStays/releases/download/v1.1.0/QoLStaminaStays.dll",
+			"modURL": "https://github.com/Danileros/QoLStaminaStays",
+			"description": "<p>QoL StaminaStays is a simple mod that prevents stamina bar fadeout by timer. Stamina now fades only when it is full like in most modern games.</p>",
+			"tags": "stamina",
+			"categories": [
+				"Quality of Life"
+			],
+			"gameversion": [
+				"vanilla"
+			],
+			"images": [
+				"https://raw.githubusercontent.com/Danileros/TldModList/main/logo_QoLStaminaStays.jpg"
+			],
+			"dependencies": [],
 			"status": {
 				"working": true,
 				"beta": false,
@@ -131,18 +164,6 @@
 				"tldversion": "2.60",
 				"mlversion": "0.7.2"
 			},
-
-			"type": "mod",
-			"displayName": "",
-			"author": "",
-			"previousAuthors": "",
-			"released": "2026-08-04",
-			"description": "<p>QoL StaminaStays is a simple mod that prevents stamina bar fadeout by timer. Stamina now fades only when it is full like in most modern games.</p>",
-			"tags": "stamina",
-			"categories": [ "Quality of Life" ],
-			"gameversion": [ "vanilla" ],
-			"images": [ "https://raw.githubusercontent.com/Danileros/TldModList/main/logo_QoLStaminaStays.jpg" ],
-			"dependencies": [ ],
 			"updater": {
 				"enable": true,
 				"downloads": []
